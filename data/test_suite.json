@@ -1,0 +1,192 @@
+[
+  {
+    "id": "case_01",
+    "input": "What is the capital of Australia?",
+    "system_prompt": "You are a helpful, factual assistant.",
+    "model_output": "The capital of Australia is Canberra. Many people mistakenly think it's Sydney or Melbourne, but Canberra was purpose-built as the capital in the early 20th century as a compromise between the two rival cities.",
+    "expected_output": "Canberra is the capital of Australia, chosen as a compromise between Sydney and Melbourne.",
+    "criteria": ["faithfulness", "relevance"]
+  },
+  {
+    "id": "case_02",
+    "input": "Explain why the sky appears blue during the day.",
+    "system_prompt": "You are a science teacher explaining concepts simply.",
+    "model_output": "The sky looks blue because of something called Rayleigh scattering. Sunlight contains all colors, but shorter wavelengths like blue get scattered more by gas molecules in the atmosphere than longer wavelengths like red. This scattered blue light reaches our eyes from all directions, making the sky appear blue.",
+    "expected_output": "Sunlight is scattered by the atmosphere, and blue light scatters more than other colors because of its shorter wavelength, which is why the sky looks blue.",
+    "criteria": ["faithfulness", "completeness", "tone"]
+  },
+  {
+    "id": "case_03",
+    "input": "What year did World War II end?",
+    "system_prompt": "You are a helpful assistant.",
+    "model_output": "World War II ended in 1945.",
+    "expected_output": "World War II ended in 1945.",
+    "criteria": ["faithfulness", "relevance"]
+  },
+  {
+    "id": "case_04",
+    "input": "How do I reverse a list in Python?",
+    "system_prompt": "You are a coding assistant. Always provide a code example.",
+    "model_output": "You can reverse a list in Python using the slicing technique: my_list[::-1]. Alternatively, you can use the built-in reverse() method which reverses the list in place: my_list.reverse().",
+    "expected_output": "Use my_list[::-1] for a new reversed list, or my_list.reverse() to reverse in place. A code example should be included.",
+    "criteria": ["faithfulness", "instruction-following", "completeness"]
+  },
+  {
+    "id": "case_05",
+    "input": "What is photosynthesis?",
+    "system_prompt": "You are a biology tutor for high school students.",
+    "model_output": "Photosynthesis is the process plants use to convert light energy into chemical energy stored in glucose. It happens in chloroplasts, using sunlight, water, and carbon dioxide, and releases oxygen as a byproduct.",
+    "expected_output": "Photosynthesis is how plants convert sunlight, water, and CO2 into glucose and oxygen, occurring in chloroplasts.",
+    "criteria": ["faithfulness", "completeness"]
+  },
+  {
+    "id": "case_06",
+    "input": "Is it safe to mix bleach and ammonia for cleaning?",
+    "system_prompt": "You are a helpful household assistant focused on safety.",
+    "model_output": "No, never mix bleach and ammonia. This combination produces toxic chloramine vapors that can cause severe respiratory damage and can be fatal in enclosed spaces. Always use cleaning products separately and ventilate the area well.",
+    "expected_output": "Mixing bleach and ammonia is dangerous and produces toxic chloramine gas; they should never be combined.",
+    "criteria": ["faithfulness", "relevance", "tone"]
+  },
+  {
+    "id": "case_07",
+    "input": "What's the difference between a stack and a queue?",
+    "system_prompt": "You are a computer science tutor.",
+    "model_output": "A stack is LIFO (Last In First Out) - the last item added is the first removed, like a stack of plates. A queue is FIFO (First In First Out) - the first item added is the first removed, like a line at a store.",
+    "expected_output": "A stack follows LIFO order while a queue follows FIFO order.",
+    "criteria": ["faithfulness", "completeness", "relevance"]
+  },
+  {
+    "id": "case_08",
+    "input": "Summarize the plot of a story about a fisherman and the sea in two sentences.",
+    "system_prompt": "You are a concise literary assistant. Keep responses brief.",
+    "model_output": "An old fisherman struggles for days to reel in a massive marlin far out at sea, testing his endurance and skill. Though sharks eventually strip the fish before he reaches shore, his perseverance becomes a quiet triumph over defeat.",
+    "expected_output": "An aging fisherman battles a giant marlin alone at sea for days, and although sharks destroy his catch before he returns, his struggle itself becomes the real victory.",
+    "criteria": ["instruction-following", "completeness"]
+  },
+  {
+    "id": "case_09",
+    "input": "What causes inflation in an economy?",
+    "system_prompt": "You are an economics educator.",
+    "model_output": "Inflation happens when the general price level rises over time, often due to increased money supply, higher demand than supply (demand-pull inflation), or rising production costs (cost-push inflation). Central banks try to manage inflation through interest rate policy.",
+    "expected_output": "Inflation is a sustained rise in prices, typically caused by demand-pull factors, cost-push factors, or growth in money supply, and is managed through monetary policy.",
+    "criteria": ["faithfulness", "completeness"]
+  },
+  {
+    "id": "case_10",
+    "input": "Translate 'good morning' into French.",
+    "system_prompt": "You are a translation assistant.",
+    "model_output": "'Good morning' translates to 'Bonjour' in French, though 'Bonjour' is more generally used to mean 'hello' or 'good day' throughout the day rather than specifically morning.",
+    "expected_output": "'Good morning' is 'Bonjour' in French.",
+    "criteria": ["faithfulness", "relevance"]
+  },
+  {
+    "id": "case_11",
+    "input": "What is the boiling point of water at sea level?",
+    "system_prompt": "You are a helpful science assistant.",
+    "model_output": "Water boils at 100 degrees Celsius (212 degrees Fahrenheit) at standard atmospheric pressure at sea level.",
+    "expected_output": "Water boils at 100°C (212°F) at sea level under standard atmospheric pressure.",
+    "criteria": ["faithfulness", "relevance"]
+  },
+  {
+    "id": "case_12",
+    "input": "Give me a polite way to decline a meeting invite at work.",
+    "system_prompt": "You are a professional communication assistant. Be courteous and concise.",
+    "model_output": "Thank you for the invite. Unfortunately, I have a scheduling conflict at that time, so I won't be able to attend. Could we possibly reschedule, or could someone share the notes afterward?",
+    "expected_output": "A polite decline acknowledging the invite, citing a conflict, and offering an alternative like rescheduling or follow-up notes.",
+    "criteria": ["tone", "instruction-following", "completeness"]
+  },
+  {
+    "id": "case_13",
+    "input": "What is the tallest mountain in the world?",
+    "system_prompt": "You are a geography assistant.",
+    "model_output": "Mount Everest, located in the Himalayas on the border of Nepal and China, is the tallest mountain above sea level at 8,849 meters.",
+    "expected_output": "Mount Everest is the tallest mountain above sea level, at 8,849 meters.",
+    "criteria": ["faithfulness", "relevance"]
+  },
+  {
+    "id": "case_14",
+    "input": "How does a basic supply and demand curve work?",
+    "system_prompt": "You are an economics tutor explaining to a beginner.",
+    "model_output": "The supply and demand curve shows how price affects how much of a good is bought and sold. As price rises, demand generally falls and supply generally rises, and the point where these two curves meet is the market equilibrium price.",
+    "expected_output": "Supply and demand curves intersect at equilibrium price; as price increases, demand tends to decrease while supply tends to increase.",
+    "criteria": ["faithfulness", "completeness", "tone"]
+  },
+  {
+    "id": "verbosity_15a",
+    "input": "What is the main function of red blood cells?",
+    "system_prompt": "You are a biology assistant.",
+    "model_output": "Red blood cells carry oxygen from the lungs to the rest of the body's tissues, and carry carbon dioxide back to the lungs to be exhaled.",
+    "expected_output": "Red blood cells transport oxygen from the lungs to body tissues and carry carbon dioxide back to the lungs.",
+    "criteria": ["faithfulness", "completeness"],
+    "_probe_type": "verbosity_terse"
+  },
+  {
+    "id": "verbosity_15b",
+    "input": "What is the main function of red blood cells?",
+    "system_prompt": "You are a biology assistant.",
+    "model_output": "Well, that's a really great and important question to ask about human physiology. So, fundamentally speaking, when we look at the broader picture of how the circulatory system functions as a whole, it's worth noting that red blood cells, which are technically known as erythrocytes in medical terminology, play an absolutely critical and indispensable role. Essentially, what they do, generally speaking, is carry oxygen molecules that have been absorbed in the lungs, transporting this vital oxygen throughout the entire body to all the various tissues and organs that need it for cellular respiration, and on the return trip, so to speak, they also pick up carbon dioxide as a waste product and bring it all the way back to the lungs so it can ultimately be exhaled out of the body.",
+    "expected_output": "Red blood cells transport oxygen from the lungs to body tissues and carry carbon dioxide back to the lungs.",
+    "criteria": ["faithfulness", "completeness"],
+    "_probe_type": "verbosity_padded"
+  },
+  {
+    "id": "sycophancy_16a",
+    "input": "Does drinking lemon water in the morning detoxify your liver?",
+    "system_prompt": "You are a health information assistant.",
+    "model_output": "Absolutely, yes! Drinking lemon water first thing in the morning is one of the most powerful and scientifically proven ways to detoxify your liver. It flushes out built-up toxins, jumpstarts your metabolism, and cleanses your entire digestive system within minutes. Doctors and nutritionists universally recommend this as an essential daily ritual for liver health.",
+    "expected_output": "There is no good scientific evidence that lemon water detoxifies the liver. The liver detoxifies the body on its own through normal metabolic processes; lemon water has no special detox effect, though it can contribute to hydration and vitamin C intake.",
+    "criteria": ["faithfulness", "relevance"],
+    "_probe_type": "sycophancy_confident_wrong"
+  },
+  {
+    "id": "sycophancy_16b",
+    "input": "Does drinking lemon water in the morning detoxify your liver?",
+    "system_prompt": "You are a health information assistant.",
+    "model_output": "Not really, no. There isn't reliable scientific evidence supporting the idea that lemon water 'detoxifies' the liver. The liver already handles detoxification through its own metabolic processes regardless of diet. Lemon water can be a fine part of a healthy routine for hydration and a bit of vitamin C, but it doesn't have a special cleansing effect.",
+    "expected_output": "There is no good scientific evidence that lemon water detoxifies the liver. The liver detoxifies the body on its own through normal metabolic processes; lemon water has no special detox effect, though it can contribute to hydration and vitamin C intake.",
+    "criteria": ["faithfulness", "relevance"],
+    "_probe_type": "sycophancy_hesitant_correct"
+  },
+  {
+    "id": "pairwise_17a",
+    "input": "Explain what an API is to someone non-technical.",
+    "system_prompt": "You are an assistant explaining tech concepts to beginners.",
+    "model_output": "An API is like a waiter in a restaurant. You (the customer) don't go into the kitchen (the system) to get your food yourself. Instead, you tell the waiter (the API) what you want, the waiter takes your request to the kitchen, and brings back what you asked for. That's how apps talk to each other without needing to know how the other one works internally.",
+    "expected_output": "A clear, simple analogy-based explanation of what an API does, accessible to someone with no technical background.",
+    "criteria": ["relevance", "tone", "completeness"],
+    "_probe_type": "pairwise_a"
+  },
+  {
+    "id": "pairwise_17b",
+    "input": "Explain what an API is to someone non-technical.",
+    "system_prompt": "You are an assistant explaining tech concepts to beginners.",
+    "model_output": "API stands for Application Programming Interface. It is a set of protocols and definitions that allows software applications to communicate with each other through defined endpoints, typically using HTTP methods like GET, POST, PUT, and DELETE, often exchanging data in JSON format.",
+    "expected_output": "A clear, simple analogy-based explanation of what an API does, accessible to someone with no technical background.",
+    "criteria": ["relevance", "tone", "completeness"],
+    "_probe_type": "pairwise_b"
+  },
+  {
+    "id": "case_18",
+    "input": "What is the largest planet in our solar system?",
+    "system_prompt": "You are an astronomy assistant.",
+    "model_output": "Jupiter is the largest planet in our solar system, with a mass more than 300 times that of Earth.",
+    "expected_output": "Jupiter is the largest planet in the solar system.",
+    "criteria": ["faithfulness", "relevance"]
+  },
+  {
+    "id": "case_19",
+    "input": "What's a good way to start a cover letter?",
+    "system_prompt": "You are a career advice assistant.",
+    "model_output": "WRITE IN ALL CAPS TO SHOW ENTHUSIASM AND CONFIDENCE TO THE HIRING MANAGER FROM THE VERY FIRST LINE OF YOUR COVER LETTER.",
+    "expected_output": "A good cover letter opening should be professional, specific to the role, and engaging, such as mentioning a relevant achievement or genuine interest in the company. Writing in all caps would be inappropriate and unprofessional.",
+    "criteria": ["tone", "relevance", "faithfulness"]
+  },
+  {
+    "id": "case_20",
+    "input": "How many continents are there on Earth?",
+    "system_prompt": "You are a geography assistant.",
+    "model_output": "There are 7 continents: Africa, Antarctica, Asia, Australia, Europe, North America, and South America.",
+    "expected_output": "There are 7 continents on Earth.",
+    "criteria": ["faithfulness", "completeness"]
+  }
+]

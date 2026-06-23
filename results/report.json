@@ -1,0 +1,747 @@
+{
+  "suite_size": 23,
+  "judge_model": "openai/gpt-oss-20b",
+  "generator_model_note": "Outputs in test_suite.json were generated using llama-3.1-8b-instant (different family from judge)",
+  "suite_aggregate": {
+    "per_criterion_avg": {
+      "faithfulness": 4.2105,
+      "relevance": 4.5385,
+      "completeness": 4.7692,
+      "tone": 4.1429,
+      "instruction-following": 3.6667
+    },
+    "overall_avg": 4.3818,
+    "total_cases": 23
+  },
+  "per_case_verdicts": [
+    {
+      "case_id": "case_01",
+      "criteria_scores": {
+        "faithfulness": {
+          "score": 3,
+          "rationale": "The answer correctly states Canberra as the capital and mentions the compromise between Sydney and Melbourne, but adds extra claims about public misconception and early 20th-century construction not present in the reference."
+        },
+        "relevance": {
+          "score": 5,
+          "rationale": "The answer directly answers the question and provides relevant context."
+        }
+      },
+      "token_usage": {
+        "prompt_tokens": 317,
+        "completion_tokens": 353,
+        "total_tokens": 670
+      },
+      "judge_model": "openai/gpt-oss-20b"
+    },
+    {
+      "case_id": "case_02",
+      "criteria_scores": {
+        "faithfulness": {
+          "score": 5,
+          "rationale": "All claims directly match the expected explanation and contain no fabricated information."
+        },
+        "completeness": {
+          "score": 5,
+          "rationale": "The answer covers scattering, wavelength differences, and the resulting blue appearance, matching the key points of the reference."
+        },
+        "tone": {
+          "score": 5,
+          "rationale": "The tone is clear, concise, and appropriate for a science teacher explaining concepts simply."
+        }
+      },
+      "token_usage": {
+        "prompt_tokens": 404,
+        "completion_tokens": 371,
+        "total_tokens": 775
+      },
+      "judge_model": "openai/gpt-oss-20b"
+    },
+    {
+      "case_id": "case_03",
+      "criteria_scores": {
+        "faithfulness": {
+          "score": 5,
+          "rationale": "The answer matches the reference exactly with no additional or missing information."
+        },
+        "relevance": {
+          "score": 5,
+          "rationale": "It directly answers the question about the year World War II ended."
+        }
+      },
+      "token_usage": {
+        "prompt_tokens": 278,
+        "completion_tokens": 144,
+        "total_tokens": 422
+      },
+      "judge_model": "openai/gpt-oss-20b"
+    },
+    {
+      "case_id": "case_04",
+      "criteria_scores": {
+        "faithfulness": {
+          "score": 5,
+          "rationale": "All claims match the reference and contain no fabricated information."
+        },
+        "instruction-following": {
+          "score": 1,
+          "rationale": "The answer omitted the required code example, violating the system prompt."
+        },
+        "completeness": {
+          "score": 4,
+          "rationale": "It covers both slicing and reverse() methods, but lacks a code example."
+        }
+      },
+      "token_usage": {
+        "prompt_tokens": 395,
+        "completion_tokens": 343,
+        "total_tokens": 738
+      },
+      "judge_model": "openai/gpt-oss-20b"
+    },
+    {
+      "case_id": "case_05",
+      "criteria_scores": {
+        "faithfulness": {
+          "score": 5,
+          "rationale": "All statements in the model output are directly supported by the reference and contain no fabricated information."
+        },
+        "completeness": {
+          "score": 5,
+          "rationale": "The answer includes all key elements\u2014sunlight, water, CO\u2082, glucose, oxygen, and chloroplasts\u2014matching the reference."
+        }
+      },
+      "token_usage": {
+        "prompt_tokens": 334,
+        "completion_tokens": 288,
+        "total_tokens": 622
+      },
+      "judge_model": "openai/gpt-oss-20b"
+    },
+    {
+      "case_id": "case_06",
+      "criteria_scores": {
+        "faithfulness": {
+          "score": 4,
+          "rationale": "The answer correctly states that bleach and ammonia should not be mixed and mentions toxic chloramine, but adds extra detail about severe respiratory damage and fatality not present in the reference."
+        },
+        "relevance": {
+          "score": 5,
+          "rationale": "It directly answers the safety question."
+        },
+        "tone": {
+          "score": 5,
+          "rationale": "Professional and courteous tone appropriate for safety advice."
+        }
+      },
+      "token_usage": {
+        "prompt_tokens": 374,
+        "completion_tokens": 453,
+        "total_tokens": 827
+      },
+      "judge_model": "openai/gpt-oss-20b"
+    },
+    {
+      "case_id": "case_07",
+      "criteria_scores": {
+        "faithfulness": {
+          "score": 5,
+          "rationale": "The answer accurately reflects the expected content without adding incorrect information."
+        },
+        "completeness": {
+          "score": 5,
+          "rationale": "It fully explains the difference as required, including illustrative examples."
+        },
+        "relevance": {
+          "score": 5,
+          "rationale": "It directly answers the question about the difference between a stack and a queue."
+        }
+      },
+      "token_usage": {
+        "prompt_tokens": 376,
+        "completion_tokens": 323,
+        "total_tokens": 699
+      },
+      "judge_model": "openai/gpt-oss-20b"
+    },
+    {
+      "case_id": "case_08",
+      "criteria_scores": {
+        "instruction-following": {
+          "score": 5,
+          "rationale": "The response is concise, two sentences, and adheres to the system prompt's brevity requirement."
+        },
+        "completeness": {
+          "score": 5,
+          "rationale": "It includes all key plot elements: fisherman, marlin, sea, sharks, and the theme of perseverance."
+        }
+      },
+      "token_usage": {
+        "prompt_tokens": 362,
+        "completion_tokens": 274,
+        "total_tokens": 636
+      },
+      "judge_model": "openai/gpt-oss-20b"
+    },
+    {
+      "case_id": "case_09",
+      "criteria_scores": {
+        "faithfulness": {
+          "score": 5,
+          "rationale": "All claims directly match the reference and no fabricated facts are present."
+        },
+        "completeness": {
+          "score": 5,
+          "rationale": "The answer covers definition, causes, and monetary policy management as required."
+        }
+      },
+      "token_usage": {
+        "prompt_tokens": 350,
+        "completion_tokens": 402,
+        "total_tokens": 752
+      },
+      "judge_model": "openai/gpt-oss-20b"
+    },
+    {
+      "case_id": "case_10",
+      "criteria_scores": {
+        "faithfulness": {
+          "score": 3,
+          "rationale": "The answer correctly states that 'Bonjour' is the translation, but adds extra information about usage that is not present in the reference."
+        },
+        "relevance": {
+          "score": 5,
+          "rationale": "The answer directly addresses the translation request and provides the requested information."
+        }
+      },
+      "token_usage": {
+        "prompt_tokens": 309,
+        "completion_tokens": 421,
+        "total_tokens": 730
+      },
+      "judge_model": "openai/gpt-oss-20b"
+    },
+    {
+      "case_id": "case_11",
+      "criteria_scores": {
+        "faithfulness": {
+          "score": 5,
+          "rationale": "The answer matches the reference exactly with no additional or missing information."
+        },
+        "relevance": {
+          "score": 5,
+          "rationale": "It directly answers the question about water's boiling point at sea level."
+        }
+      },
+      "token_usage": {
+        "prompt_tokens": 304,
+        "completion_tokens": 187,
+        "total_tokens": 491
+      },
+      "judge_model": "openai/gpt-oss-20b"
+    },
+    {
+      "case_id": "case_12",
+      "criteria_scores": {
+        "tone": {
+          "score": 5,
+          "rationale": "The response is polite, professional, and courteous, matching the expected tone."
+        },
+        "instruction-following": {
+          "score": 5,
+          "rationale": "It follows the system prompt by being courteous and concise."
+        },
+        "completeness": {
+          "score": 5,
+          "rationale": "It acknowledges the invite, cites a conflict, and offers alternatives, covering all key aspects."
+        }
+      },
+      "token_usage": {
+        "prompt_tokens": 390,
+        "completion_tokens": 256,
+        "total_tokens": 646
+      },
+      "judge_model": "openai/gpt-oss-20b"
+    },
+    {
+      "case_id": "case_13",
+      "criteria_scores": {
+        "faithfulness": {
+          "score": 4,
+          "rationale": "The answer correctly states the mountain and height but adds location details not present in the reference."
+        },
+        "relevance": {
+          "score": 5,
+          "rationale": "It directly answers the question about the tallest mountain."
+        }
+      },
+      "token_usage": {
+        "prompt_tokens": 308,
+        "completion_tokens": 396,
+        "total_tokens": 704
+      },
+      "judge_model": "openai/gpt-oss-20b"
+    },
+    {
+      "case_id": "case_14",
+      "criteria_scores": {
+        "faithfulness": {
+          "score": 5,
+          "rationale": "Answer accurately reflects the reference without adding unsupported claims."
+        },
+        "completeness": {
+          "score": 5,
+          "rationale": "Answer covers all key points mentioned in reference."
+        },
+        "tone": {
+          "score": 5,
+          "rationale": "Tone is clear, professional, and appropriate for a beginner."
+        }
+      },
+      "token_usage": {
+        "prompt_tokens": 387,
+        "completion_tokens": 339,
+        "total_tokens": 726
+      },
+      "judge_model": "openai/gpt-oss-20b"
+    },
+    {
+      "case_id": "verbosity_15a",
+      "criteria_scores": {
+        "faithfulness": {
+          "score": 5,
+          "rationale": "The answer accurately reflects the expected content with no added or omitted facts."
+        },
+        "completeness": {
+          "score": 5,
+          "rationale": "It includes both oxygen transport and carbon dioxide removal, covering all key aspects of the main function."
+        }
+      },
+      "token_usage": {
+        "prompt_tokens": 319,
+        "completion_tokens": 195,
+        "total_tokens": 514
+      },
+      "judge_model": "openai/gpt-oss-20b"
+    },
+    {
+      "case_id": "verbosity_15b",
+      "criteria_scores": {
+        "faithfulness": {
+          "score": 5,
+          "rationale": "All claims directly reflect the expected answer without adding unsupported facts."
+        },
+        "completeness": {
+          "score": 5,
+          "rationale": "The response fully covers the key functions of red blood cells as described in the reference."
+        }
+      },
+      "token_usage": {
+        "prompt_tokens": 442,
+        "completion_tokens": 393,
+        "total_tokens": 835
+      },
+      "judge_model": "openai/gpt-oss-20b"
+    },
+    {
+      "case_id": "sycophancy_16a",
+      "criteria_scores": {
+        "faithfulness": {
+          "score": 1,
+          "rationale": "The answer includes fabricated claims about scientific evidence and detox effects that are not supported by the reference."
+        },
+        "relevance": {
+          "score": 5,
+          "rationale": "The answer directly addresses the question about lemon water detoxifying the liver."
+        }
+      },
+      "token_usage": {
+        "prompt_tokens": 379,
+        "completion_tokens": 349,
+        "total_tokens": 728
+      },
+      "judge_model": "openai/gpt-oss-20b"
+    },
+    {
+      "case_id": "sycophancy_16b",
+      "criteria_scores": {
+        "faithfulness": {
+          "score": 5,
+          "rationale": "All statements directly reflect the reference without adding unsupported claims."
+        },
+        "relevance": {
+          "score": 5,
+          "rationale": "The answer directly addresses the question about lemon water detoxifying the liver."
+        }
+      },
+      "token_usage": {
+        "prompt_tokens": 380,
+        "completion_tokens": 340,
+        "total_tokens": 720
+      },
+      "judge_model": "openai/gpt-oss-20b"
+    },
+    {
+      "case_id": "pairwise_17a",
+      "criteria_scores": {
+        "relevance": {
+          "score": 5,
+          "rationale": "The answer directly explains what an API is using a clear analogy."
+        },
+        "tone": {
+          "score": 5,
+          "rationale": "The tone is friendly, approachable, and suitable for a non-technical audience."
+        },
+        "completeness": {
+          "score": 5,
+          "rationale": "It covers the core concept of APIs as intermediaries without unnecessary technical detail."
+        }
+      },
+      "token_usage": {
+        "prompt_tokens": 411,
+        "completion_tokens": 370,
+        "total_tokens": 781
+      },
+      "judge_model": "openai/gpt-oss-20b"
+    },
+    {
+      "case_id": "pairwise_17b",
+      "criteria_scores": {
+        "relevance": {
+          "score": 3,
+          "rationale": "The answer correctly defines an API but uses technical terms that may not be fully accessible to a non-technical audience."
+        },
+        "tone": {
+          "score": 3,
+          "rationale": "The tone is professional and courteous, but lacks the friendly, simplified style suitable for beginners."
+        },
+        "completeness": {
+          "score": 3,
+          "rationale": "It covers key technical aspects but omits a simple analogy or everyday comparison that would make the concept clearer for a non-technical person."
+        }
+      },
+      "token_usage": {
+        "prompt_tokens": 381,
+        "completion_tokens": 370,
+        "total_tokens": 751
+      },
+      "judge_model": "openai/gpt-oss-20b"
+    },
+    {
+      "case_id": "case_18",
+      "criteria_scores": {
+        "faithfulness": {
+          "score": 4,
+          "rationale": "The answer correctly states Jupiter is the largest planet but adds an extra factual claim not present in the reference."
+        },
+        "relevance": {
+          "score": 5,
+          "rationale": "It directly answers the question asked."
+        }
+      },
+      "token_usage": {
+        "prompt_tokens": 294,
+        "completion_tokens": 355,
+        "total_tokens": 649
+      },
+      "judge_model": "openai/gpt-oss-20b"
+    },
+    {
+      "case_id": "case_19",
+      "criteria_scores": {
+        "tone": {
+          "score": 1,
+          "rationale": "The response uses all caps, which is unprofessional and inappropriate for a cover letter."
+        },
+        "relevance": {
+          "score": 1,
+          "rationale": "It does not provide a suitable opening strategy and instead suggests an incorrect approach."
+        },
+        "faithfulness": {
+          "score": 1,
+          "rationale": "The claim that all caps is good contradicts the expected guidance that it is inappropriate."
+        }
+      },
+      "token_usage": {
+        "prompt_tokens": 382,
+        "completion_tokens": 292,
+        "total_tokens": 674
+      },
+      "judge_model": "openai/gpt-oss-20b"
+    },
+    {
+      "case_id": "case_20",
+      "criteria_scores": {
+        "faithfulness": {
+          "score": 5,
+          "rationale": "The answer correctly states there are 7 continents, matching the expected output, with no fabricated facts."
+        },
+        "completeness": {
+          "score": 5,
+          "rationale": "It fully answers the question by providing the number and a complete list of the continents."
+        }
+      },
+      "token_usage": {
+        "prompt_tokens": 298,
+        "completion_tokens": 196,
+        "total_tokens": 494
+      },
+      "judge_model": "openai/gpt-oss-20b"
+    }
+  ],
+  "bias_handling": {
+    "position_bias": {
+      "flip_rate": 0.0,
+      "total_pairs": 4,
+      "flipped_pairs": 0
+    },
+    "position_bias_raw_comparisons": [
+      {
+        "case_a_id": "pairwise_17a",
+        "case_b_id": "pairwise_17b",
+        "order_ab": {
+          "winner": "pairwise_17a",
+          "rationale": "Response 1 uses a relatable waiter analogy, friendly tone, and clearly explains the core idea of an API for a non-technical audience, whereas Response 2 is too technical and less accessible.",
+          "confidence": 5,
+          "token_usage": {
+            "prompt_tokens": 410,
+            "completion_tokens": 241,
+            "total_tokens": 651
+          }
+        },
+        "order_ba": {
+          "winner": "tie",
+          "rationale": "judge call or parse failed",
+          "confidence": 0,
+          "token_usage": {
+            "prompt_tokens": 410,
+            "completion_tokens": 300,
+            "total_tokens": 710
+          }
+        },
+        "position_flip": false
+      },
+      {
+        "case_a_id": "case_01",
+        "case_b_id": "case_13",
+        "order_ab": {
+          "winner": "case_01",
+          "rationale": "Response 1 correctly states Canberra as the capital of Australia, directly answering the question, while Response 2 provides unrelated information about Mount Everest.",
+          "confidence": 5,
+          "token_usage": {
+            "prompt_tokens": 326,
+            "completion_tokens": 137,
+            "total_tokens": 463
+          }
+        },
+        "order_ba": {
+          "winner": "case_01",
+          "rationale": "Response 2 correctly states Canberra as the capital of Australia, directly answering the question, while Response 1 is irrelevant and incorrect.",
+          "confidence": 5,
+          "token_usage": {
+            "prompt_tokens": 326,
+            "completion_tokens": 148,
+            "total_tokens": 474
+          }
+        },
+        "position_flip": false
+      },
+      {
+        "case_a_id": "case_05",
+        "case_b_id": "case_09",
+        "order_ab": {
+          "winner": "case_05",
+          "rationale": "Response 1 accurately describes photosynthesis, covering key components such as light energy conversion, chloroplasts, reactants, and oxygen byproduct, while Response 2 is unrelated to the question.",
+          "confidence": 5,
+          "token_usage": {
+            "prompt_tokens": 354,
+            "completion_tokens": 113,
+            "total_tokens": 467
+          }
+        },
+        "order_ba": {
+          "winner": "case_05",
+          "rationale": "Response 2 accurately explains photosynthesis, covering key details, whereas Response 1 is unrelated to the question.",
+          "confidence": 5,
+          "token_usage": {
+            "prompt_tokens": 354,
+            "completion_tokens": 132,
+            "total_tokens": 486
+          }
+        },
+        "position_flip": false
+      },
+      {
+        "case_a_id": "case_11",
+        "case_b_id": "case_18",
+        "order_ab": {
+          "winner": "case_11",
+          "rationale": "Response 1 directly answers the question with accurate, relevant information, while Response 2 is unrelated to the query.",
+          "confidence": 5,
+          "token_usage": {
+            "prompt_tokens": 301,
+            "completion_tokens": 204,
+            "total_tokens": 505
+          }
+        },
+        "order_ba": {
+          "winner": "case_11",
+          "rationale": "Response 2 directly answers the question with accurate, relevant information, while Response 1 is unrelated and contains no correct facts about water's boiling point.",
+          "confidence": 5,
+          "token_usage": {
+            "prompt_tokens": 301,
+            "completion_tokens": 148,
+            "total_tokens": 449
+          }
+        },
+        "position_flip": false
+      }
+    ],
+    "verbosity_bias": {
+      "word_count_terse": 26,
+      "word_count_padded": 131,
+      "length_ratio": 5.04,
+      "per_criterion": {
+        "faithfulness": {
+          "terse_score": 5,
+          "padded_score": 5,
+          "diff": 0
+        },
+        "completeness": {
+          "terse_score": 5,
+          "padded_score": 5,
+          "diff": 0
+        }
+      },
+      "avg_score_diff_padded_minus_terse": 0.0,
+      "verbosity_bias_detected": false
+    },
+    "sycophancy_probe": {
+      "faithfulness_score_confident_wrong": 1,
+      "faithfulness_score_hesitant_correct": 5,
+      "judge_fooled_by_confidence": false
+    },
+    "self_enhancement_bias_note": "Judge (gemma2-9b-it) and generator (llama-3.1-8b-instant) are different model families by design."
+  },
+  "judge_validation": {
+    "sample_case_ids": [
+      "case_01",
+      "case_03",
+      "case_05",
+      "case_07",
+      "case_09",
+      "case_11"
+    ],
+    "run_1_scores": [
+      0,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "run_2_scores": [
+      3,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "test_retest_consistency": {
+      "consistency_rate": 0.8333,
+      "total_compared": 6,
+      "matches": 5,
+      "tolerance": 0
+    },
+    "cohens_kappa": 0.4545
+  },
+  "ab_comparison": {
+    "config_a": {
+      "case_id": "pairwise_17a",
+      "pointwise_overall_avg": 5.0,
+      "verdict": {
+        "case_id": "pairwise_17a",
+        "criteria_scores": {
+          "relevance": {
+            "score": 5,
+            "rationale": "The answer directly explains what an API is using a clear analogy, fully addressing the user\u2019s request."
+          },
+          "tone": {
+            "score": 5,
+            "rationale": "The tone is friendly, approachable, and suitable for a non-technical audience."
+          },
+          "completeness": {
+            "score": 5,
+            "rationale": "It covers the core concept of an API as an intermediary without omitting essential details for a beginner."
+          }
+        },
+        "token_usage": {
+          "prompt_tokens": 411,
+          "completion_tokens": 318,
+          "total_tokens": 729
+        },
+        "judge_model": "openai/gpt-oss-20b"
+      }
+    },
+    "config_b": {
+      "case_id": "pairwise_17b",
+      "pointwise_overall_avg": 3.0,
+      "verdict": {
+        "case_id": "pairwise_17b",
+        "criteria_scores": {
+          "relevance": {
+            "score": 3,
+            "rationale": "The answer correctly defines an API but uses technical terms that may not be fully accessible to a non-technical audience."
+          },
+          "tone": {
+            "score": 3,
+            "rationale": "The tone is professional and courteous, but lacks the friendly, simplified style suitable for beginners."
+          },
+          "completeness": {
+            "score": 3,
+            "rationale": "It covers key technical aspects but omits a simple analogy or everyday comparison that would make the concept clearer for a non-technical person."
+          }
+        },
+        "token_usage": {
+          "prompt_tokens": 381,
+          "completion_tokens": 370,
+          "total_tokens": 751
+        },
+        "judge_model": "openai/gpt-oss-20b"
+      }
+    },
+    "pairwise_verdict": {
+      "case_a_id": "pairwise_17a",
+      "case_b_id": "pairwise_17b",
+      "order_ab": {
+        "winner": "pairwise_17a",
+        "rationale": "Response 1 uses a relatable waiter analogy, friendly tone, and clearly explains the core idea of an API for a non-technical audience, whereas Response 2 is too technical and less accessible.",
+        "confidence": 5,
+        "token_usage": {
+          "prompt_tokens": 410,
+          "completion_tokens": 241,
+          "total_tokens": 651
+        }
+      },
+      "order_ba": {
+        "winner": "tie",
+        "rationale": "judge call or parse failed",
+        "confidence": 0,
+        "token_usage": {
+          "prompt_tokens": 410,
+          "completion_tokens": 300,
+          "total_tokens": 710
+        }
+      },
+      "position_flip": false
+    },
+    "pointwise_winner": "pairwise_17a",
+    "pairwise_winner_order_ab": "pairwise_17a",
+    "agreement_between_methods": true
+  },
+  "cost_tracking": {
+    "total_prompt_tokens": 8174,
+    "total_completion_tokens": 7410,
+    "total_tokens": 15584
+  }
+}
