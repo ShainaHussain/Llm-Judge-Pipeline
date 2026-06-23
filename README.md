@@ -21,17 +21,17 @@ llm-judge-pipeline/
 
 ├── data/
 
-│   └── test_suite.json     # 20 QA cases, including deliberate bias-probe pairs
+   └── test_suite.json     
 
-├── judge.py                  # pointwise + pairwise judging, rubric, JSON parsing
+├── judge.py                 
 
-├── metrics.py                 # bias math (flip rate, verbosity, sycophancy), kappa, consistency
+├── metrics.py                 
 
-├── evaluate.py                # orchestrator: runs full pipeline, writes report.json
+├── evaluate.py                
 
 ├── results/
 
-│   └── report.json           # full structured output from this run
+   └── report.json           
 
 ├── requirements.txt
 
@@ -50,7 +50,7 @@ python -m venv venv
 venv\Scripts\activate        # or source venv/bin/activate on Mac/Linux
 pip install -r requirements.txt
 cp .env.example .env
-# add your GROQ_API_KEY to .env
+
 ```
 
 ## Usage
